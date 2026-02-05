@@ -1,71 +1,61 @@
-&lt;!DOCTYPE html&gt;
-&lt;html lang=&quot;en&quot;&gt;
-&lt;head&gt;
-&lt;meta charset=&quot;UTF-8&quot;&gt;
-&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
-&lt;title&gt;RecipeJS - Your Functional Cooking Companion&lt;/title&gt;
-&lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RecipeJS - Your Functional Cooking Companion</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
 
-&lt;/head&gt;
-&lt;body&gt;
-&lt;!-- Header Section --&gt;
-&lt;header&gt;
-&lt;h1&gt;RecipeJS&lt;/h1&gt;
-&lt;p&gt;Your Functional Cooking Companion&lt;/p&gt;
-&lt;/header&gt;
-&lt;!-- Main Content --&gt;
-&lt;main&gt;
-&lt;div id=&quot;recipe-container&quot;&gt;
-&lt;!-- Recipe cards will be rendered here by JavaScript --&gt;
-&lt;/div&gt;
-&lt;/main&gt;
-&lt;script src=&quot;app.js&quot;&gt;&lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;
+<body>
+    <header>
+        <h1>RecipeJS</h1>
+        <p>Your Functional Cooking Companion</p>
 
-&lt;!DOCTYPE html&gt;
-&lt;html lang=&quot;en&quot;&gt;
+        <!-- Search -->
+        <div class="search-container">
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search recipes or ingredients..."
+                autocomplete="off"
+            />
+            <button
+                id="clear-search"
+                class="clear-btn"
+                style="display: none;"
+            >
+                ✕
+            </button>
+        </div>
+    </header>
 
-&lt;head&gt;
-&lt;meta charset=&quot;UTF-8&quot;&gt;
-&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
-&lt;title&gt;RecipeJS - Your Functional Cooking Companion&lt;/title&gt;
-&lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
-&lt;/head&gt;
-&lt;body&gt;
+    <main>
+        <div class="controls">
+            <div class="filters">
+                <button data-filter="all" class="active">All</button>
+                <button data-filter="easy">Easy</button>
+                <button data-filter="medium">Medium</button>
+                <button data-filter="hard">Hard</button>
+                <button data-filter="quick">Quick (&lt; 30 min)</button>
+                <button data-filter="favorites">❤️ Favorites</button>
+            </div>
 
-&lt;header&gt;
-&lt;h1&gt;RecipeJS&lt;/h1&gt;
-&lt;p&gt;Your Functional Cooking Companion&lt;/p&gt;
-&lt;/header&gt;
+            <div class="sorts">
+                <button data-sort="none" class="active">Default</button>
+                <button data-sort="name">Sort by Name</button>
+                <button data-sort="time">Sort by Time</button>
+            </div>
+        </div>
 
-&lt;main&gt;
-&lt;!-- Filter &amp; Sort Controls --&gt;
-&lt;div class=&quot;controls&quot;&gt;
+        <!-- Counter -->
+        <div class="recipe-info">
+            <p id="recipe-count">Showing 8 of 8 recipes</p>
+        </div>
 
-&lt;!-- Filter Buttons --&gt;
-&lt;div class=&quot;filters&quot;&gt;
-&lt;button data-filter=&quot;all&quot; class=&quot;active&quot;&gt;All&lt;/button&gt;
-&lt;button data-filter=&quot;easy&quot;&gt;Easy&lt;/button&gt;
-&lt;button data-filter=&quot;medium&quot;&gt;Medium&lt;/button&gt;
-&lt;button data-filter=&quot;hard&quot;&gt;Hard&lt;/button&gt;
-&lt;button data-filter=&quot;quick&quot;&gt;Quick (&amp;lt;30min)&lt;/button&gt;
+        <div id="recipe-container"></div>
+    </main>
 
-&lt;/div&gt;
-
-&lt;!-- Sort Buttons --&gt;
-&lt;div class=&quot;sorts&quot;&gt;
-&lt;button data-sort=&quot;none&quot; class=&quot;active&quot;&gt;Default&lt;/button&gt;
-&lt;button data-sort=&quot;name&quot;&gt;Sort by Name&lt;/button&gt;
-&lt;button data-sort=&quot;time&quot;&gt;Sort by Time&lt;/button&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;
-
-&lt;!-- Recipes will be rendered here --&gt;
-&lt;div id=&quot;recipe-container&quot;&gt;&lt;/div&gt;
-&lt;/main&gt;
-
-&lt;script src=&quot;app.js&quot;&gt;&lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;
+    <script src="app.js"></script>
+</body>
+</html>
